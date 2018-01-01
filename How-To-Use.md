@@ -25,15 +25,31 @@ Read the following sections to get a basic idea of how to use the Workspace.
 <a name="create-board" />
 
 ## Creating a Board
+1. Click on the _"+"_ in the navbar. This should open up a dialog
+2. Enter the name of your board and select an icon from the drop-down list. Once done, click the _"OK"_ button
+3. Your new board should now be visible in front of you
+
+[[images/how-to-use/04 new board.png]]
 
 <a name="add-windows" />
 
 ## Adding Windows
+1. Click on the _New Window_ button located at the bottom of pop-out drawer. This should open up a dialog.
+2. Enter the name of your window and then select a file or an application's executable using the _"Search"_ icon. Once done, click the _"OK"_ button
+3. Your new window should now be visible in your board. Reposition or resize your new window as needed.
+
+[[images/how-to-use/05 new window.png]]
+
+[[images/how-to-use/06 resized window.png]]
 
 <a name="save-boards" />
 
 ## Saving Boards
 
+[[images/how-to-use/08 save boards.png]]
+
 <a name="activate-boards" />
 
 ## Activating Boards
+
+[[images/how-to-use/07 activate board.png]]
