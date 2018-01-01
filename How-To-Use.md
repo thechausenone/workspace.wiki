@@ -36,7 +36,7 @@ Read the following sections to get a basic idea of how to use the Workspace.
 <a name="add-windows" />
 
 ## Adding Windows
-1. Click on the _New Window_ button located at the bottom of pop-out drawer. This should open up a dialog.
+1. Click on the _New Window_ button located at the bottom of the pop-out drawer. This should open up a dialog.
 2. Enter the name of your window and then select a file or an application's executable using the _"Search"_ icon. Once done, click the _"OK"_ button
 3. Your new window should now be visible in your board. Reposition or resize your new window as needed.
 
