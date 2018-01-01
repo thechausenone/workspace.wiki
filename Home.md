@@ -15,8 +15,8 @@ _Note: the current release only supports Windows at the moment_
 
 ## What Is Workspace built with?
 
-| Technology              | Usage         |
-| -------------           |:-------------:|
-| [[images/angular.jpg]]  | right-aligned |
-| [[images/electron.png]] | centered      |
-| [[images/firebase.png]] | are neat      |
+| Technology    | Usage         |
+| ------------- |:-------------:|
+| [![](https://github.com/thechausenone/workspace/wiki/images/angular.jpg)](https://angular.io/)                                                    | right-aligned |
+| [![](https://github.com/thechausenone/workspace/wiki/images/electron.png)](https://electronjs.org/)                     | centered      |
+| [![](https://github.com/thechausenone/workspace/wiki/images/firebase.png)](https://firebase.google.com/)                | are neat      |
