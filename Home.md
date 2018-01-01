@@ -1,4 +1,4 @@
-![workspace logo](https://github.com/thechausenone/workspace/blob/master/src/favicon.ico)
+[[images/logo-with-text.png]]
 
 1. <a href="#what">What Is Workspace?</a>
 2. <a href="#tech">What Is Workspace Built with?</a>
@@ -15,8 +15,8 @@ _Note: the current release only supports Windows at the moment_
 
 ## What Is Workspace built with?
 
-| Logo          | Name          | Description  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| Technology              | Usage         |
+| -------------           |:-------------:|
+| [[images/angular.jpg]]  | right-aligned |
+| [[images/electron.png]] | centered      |
+| [[images/firebase.png]] | are neat      |
