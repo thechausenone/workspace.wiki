@@ -20,6 +20,7 @@ Read the following sections to get a basic idea of how to use the Workspace.
 [[images/how-to-use/00 home.png]]
 [[images/how-to-use/01 signin.png]]
 [[images/how-to-use/02 signup.png]]
+[[images/how-to-use/account screen.png]]
 [[images/how-to-use/03 defaults.png]]
 
 <a name="create-board" />
@@ -30,6 +31,7 @@ Read the following sections to get a basic idea of how to use the Workspace.
 3. Your new board should now be visible in front of you
 
 [[images/how-to-use/04 new board.png]]
+[[images/how-to-use/new board after.png]]
 
 <a name="add-windows" />
 
@@ -57,4 +59,7 @@ Read the following sections to get a basic idea of how to use the Workspace.
 1. Choose a board and click on the down-pointing chevron beside the board's title
 2. Click _"Activate Boards"_ and let it run. If successful, you'll see you're windows start opening and resizing to the appropriate locations
 
+_Note: windows that do not contain a file link (i.e., the default window) will not be accounted for when a board is being activated_
+
 [[images/how-to-use/07 activate board.png]]
+[[images/how-to-use/after activate board.png]]
