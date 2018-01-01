@@ -18,5 +18,5 @@ _Note: the current release only supports Windows at the moment_
 | Technology              | Usage         |
 | -------------           |:-------------:|
 | [[images/angular.jpg]]  | right-aligned |
-|  | centered      |
-| | are neat      |
+| [[images/electron.png]] | centered      |
+| [[images/firebase.png]] | are neat      |
