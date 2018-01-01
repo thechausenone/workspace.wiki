@@ -45,11 +45,16 @@ Read the following sections to get a basic idea of how to use the Workspace.
 <a name="save-boards" />
 
 ## Saving Boards
+**User data will not be saved by default**. To save your boards:
+1. Click on  the _"Menu"_ icon in the top left 
+2. Click _"Save Boards"_
 
 [[images/how-to-use/08 save boards.png]]
 
 <a name="activate-boards" />
 
 ## Activating Boards
+1. Choose a board and click on the down-pointing chevron beside the board's title
+2. Click _"Activate Boards"_ and let it run. If successful, you'll see you're windows start opening and resizing to the appropriate locations
 
 [[images/how-to-use/07 activate board.png]]
