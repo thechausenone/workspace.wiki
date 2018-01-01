@@ -16,7 +16,7 @@ _Note: the current release only supports Windows at the moment_
 ## What Is Workspace built with?
 
 | Technology    | Usage         |
-| ------------- |:-------------:|
-| [![](https://github.com/thechausenone/workspace/wiki/images/angular.jpg)](https://angular.io/)                                                    | right-aligned |
-| [![](https://github.com/thechausenone/workspace/wiki/images/electron.png)](https://electronjs.org/)                     | centered      |
-| [![](https://github.com/thechausenone/workspace/wiki/images/firebase.png)](https://firebase.google.com/)                | are neat      |
+| ------------- |:-------------|
+| [![](https://github.com/thechausenone/workspace/wiki/images/angular.jpg)](https://angular.io/)                                                    | Angular is the front-end framework that was used in the development of Workspace. Pretty much all user interaction, along with interaction with the Electron API & Firebase, is handled through Angular.  |
+| [![](https://github.com/thechausenone/workspace/wiki/images/electron.png)](https://electronjs.org/)                     | Electron enabled Workspace to be built using web technologies (i.e., Angular, HTML/CSS, Typescript) and then deployed to a desktop environment. It comes with a utility that make packaging the app into an executable possible, along with an API that handles desktop specific interactions.
+| [![](https://github.com/thechausenone/workspace/wiki/images/firebase.png)](https://firebase.google.com/)                | Firebase's authentication and real-time database services are used to maintain user data. User's **must** create an account with Workspace and after doing so, they will be able to save their _boards_ and _windows_ to the database.      |
